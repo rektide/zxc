@@ -321,6 +321,7 @@ Community-maintained bindings:
 | **Go** (native, no cgo) | pkg.go.dev | `go get github.com/chmike/zxc-go` | <https://github.com/chmike/zxc-go> | [@chmike](https://github.com/chmike) |
 | **Nim** | nimble | `nimble install zxc` | <https://github.com/openpeeps/zxc-nim> | [@georgelemon](https://github.com/georgelemon) |
 | **Free Pascal** | Build from source | Clone the repository | <https://github.com/Xelitan/Free-Pascal-port-of-ZXC-compressor-decompressor> | [@Xelitan](https://github.com/Xelitan) |
+| **Rust** (pure Rust) | Build from source | Clone the repository | <https://tangled.org/jauntywunderkind.bsky.social/zxc-rs> | [@rektide](https://github.com/rektide) |
 
 ## In-Place Decompression
 
